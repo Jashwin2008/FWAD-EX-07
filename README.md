@@ -27,6 +27,7 @@ Validate the HTML and CSS code and execute the web application in Localhost.
 PROGRAM
 
 OUTPUT
+<img width="1557" height="798" alt="image" src="https://github.com/user-attachments/assets/f42944fd-29ec-448e-b1af-8435bb28521a" />
 
 RESULT
 Thus the program for creating different shapes using HTML5 Canvas graphics is successfully executed.
